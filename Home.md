@@ -3,8 +3,9 @@
 ### Task
 
 Column name|Data type|Notes
-|---|---|---|
-|Name | Varchar(300)|
+---|---|---
+Id | Varchar(50) | UUID
+Name | Varchar(300)|
 Description | Varchar(500)
 Due_date | Datetime
 Is_complete | Boolean
