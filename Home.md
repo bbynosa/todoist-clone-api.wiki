@@ -10,7 +10,7 @@ Due_date | Datetime
 Is_complete | Boolean
 Priority | Int
 Author | Varchar(50)
-Created_at | Varchar(50)
+Created_at | Datetime
 Updated_at | Datetime
 
 
